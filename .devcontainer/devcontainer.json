@@ -1,0 +1,26 @@
+// MuMuAINovel — GitHub Codespace dev container
+// Open the app at the "Local App" forward notification or:
+//   https://CODESPACE-NAME-8000.app.github.dev
+{
+  "name": "MuMuAINovel",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "latest",
+      "dockerDashComposeVersion": "v2"
+    }
+  },
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "MuMuAINovel App",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "codespaces": {
+      "extensions": ["ms-azuretools.vscode-docker"]
+    }
+  }
+}
