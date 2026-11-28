@@ -1,0 +1,7 @@
+# MuMuAINovel — Codespace / quick-start override
+# Uses the prebuilt Docker Hub image (embedding model included).
+# Usage: docker compose -f docker-compose.yml -f docker-compose.codespace.yml up -d
+services:
+  mumuainovel:
+    build: !reset null
+    image: mumujie/mumuainovel:latest
